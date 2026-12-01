@@ -32,7 +32,7 @@ function App() {
   };
 
   return (
-    <div className="w-full min-h-screen bg-rose-300 flex justify-center items-center">
+    <div className="w-full min-h-screen bg-linear-to-r from-rose-500 via-cyan-500 to-fuchsia-400 flex justify-center items-center">
       <div className="w-md p-4 space-y-3">
         {/* form */}
         <div className="bg-white p-5 rounded-md shadow-md">
@@ -105,14 +105,13 @@ function App() {
             <div className="flex gap-2">
               <button
                 type="button"
-                  onClick={clearForm}
+                onClick={clearForm}
                 className="w-1/2 px-6 py-2 text-white bg-rose-400 hover:bg-rose-500 transition-colors duration-300 cursor-pointer"
               >
                 Clear
               </button>
 
               <button
-            
                 type="submit"
                 className="w-1/2 px-6 py-2 text-white bg-blue-600 hover:bg-cyan-500 transition-colors duration-300 cursor-pointer"
               >
@@ -126,7 +125,7 @@ function App() {
             <h3 className="text-center text-xl font-bold text-emerald-400 font-mono">
               Result
             </h3>
-            
+
             <h4>Username : {form.username}</h4>
             <h4>Date of Birth : {form.dob}</h4>
             <h4>Password : {form.password}</h4>
